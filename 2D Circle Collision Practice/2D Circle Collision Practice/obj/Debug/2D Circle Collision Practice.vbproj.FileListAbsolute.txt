@@ -1,0 +1,44 @@
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe.config
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.pdb
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.xml
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbprojAssemblyReference.cache
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Form1.resources
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Resources.resources
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbproj.GenerateResource.cache
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbproj.CoreCompileInputs.cache
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.exe
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.xml
+D:\Tom\Documents\Visual Studio 2019\Projects\Project\Object Flight Model Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.pdb
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe.config
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.exe
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.xml
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.pdb
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.pdb
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.xml
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Form1.resources
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Resources.resources
+\\thanatos\students\Leave2021\T.Evans21\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbproj.GenerateResource.Cache
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe.config
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.exe
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.xml
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.pdb
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.pdb
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.xml
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Form1.resources
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Resources.resources
+H:\Visual Studio 2017\Projects\Project\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbproj.GenerateResource.Cache
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe.config
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.exe
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.pdb
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\bin\Debug\2D Circle Collision Practice.xml
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbprojAssemblyReference.cache
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Form1.resources
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\_2D_Circle_Collision_Practice.Resources.resources
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbproj.GenerateResource.cache
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.vbproj.CoreCompileInputs.cache
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.exe
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.xml
+C:\Users\Tom\OneDrive\Documents\Visual Studio 2019\Projects\Project\2D Circle Collision Practice\2D Circle Collision Practice\obj\Debug\2D Circle Collision Practice.pdb
